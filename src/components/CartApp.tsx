@@ -486,7 +486,7 @@ export default function CartApp({ products }: { products: ProductView[] }) {
               <a href={url("/terms/shopping/")} target="_blank" class="mx-0.5 underline">
                 購物服務條款
               </a>
-              。收到商品後 7 天內可不說明理由退貨（運費由本店負擔），退貨後 15 天內全額退款。
+              。
             </p>
           )}
           <button
