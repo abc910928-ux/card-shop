@@ -6,9 +6,8 @@ number: P-159
 language: 日文
 price: 1700
 unit: 組
-stock: 50              # 可預購數量
-payments: [transfer]   # 預購只收轉帳
-preorder: { eta: 12 月左右 }
+stock: 35              # 現貨數量
+payments: [transfer]   # 只收銀行轉帳：下單後直接付款
 images: ["../../assets/products/op-jump-p159.jpg"]
 addedAt: 2026-10-03
 featured: true
