@@ -12,6 +12,7 @@ preorder: { eta: 11 月中（10/31 發售後約 2 週） }
 images: ["../../assets/products/op-eb05.webp"]
 addedAt: 2026-10-03
 featured: true
+hidden: true           # 已下架
 ---
 ONE PIECE CARD GAME Extra Booster「ONE PIECE Heroines Edition Vol.2」（EB-05）日文版，2026/10/31 發售。
 

@@ -9,6 +9,7 @@ stock: 3
 images: ["../../assets/products/op-pcc-mera-mera.jpg"]
 addedAt: 2026-10-03
 featured: true
+hidden: true           # 已下架
 ---
 ONE PIECE CARD GAME「プレミアムカードコレクション -メラメラの実争奪戦 Edition-」，日本官方活動「メラメラの実争奪戦」的限定商品。
 
