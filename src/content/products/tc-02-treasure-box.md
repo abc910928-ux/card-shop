@@ -5,7 +5,7 @@ game: 航海王
 set: TC-02
 language: 日文
 price: 3200
-stock: 12              # 現貨數量（含之前預購已登記的）
+stock: 0               # 已售完
 payments: [transfer]   # 只收銀行轉帳：下單後直接付款
 images: ["../../assets/products/tc-02-treasure-box.jpg"]
 addedAt: 2026-10-02
