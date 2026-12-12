@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { ProductCard } from "../components/ProductCard";
+import LiveProductCard from "../components/LiveProductCard";
 import { CardArt } from "../components/CardArt";
 import ComingSoon from "../components/ComingSoon.astro";
 import { getProductViews } from "../lib/catalog";
@@ -118,7 +118,7 @@ const catIcon: Record<string, string> = {
       latest.length > 0 ? (
         <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
           {latest.map((p) => (
-            <ProductCard p={p} />
+            <LiveProductCard client:visible p={p} />
           ))}
         </div>
       ) : (

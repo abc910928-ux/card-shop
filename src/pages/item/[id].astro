@@ -5,7 +5,7 @@ import Gallery from "../../components/Gallery.astro";
 import OrderPanel from "../../components/OrderPanel";
 import PreorderPanel from "../../components/PreorderPanel";
 import WishlistButton from "../../components/WishlistButton";
-import { ProductCard } from "../../components/ProductCard";
+import LiveProductCard from "../../components/LiveProductCard";
 import { getProducts, toView, type ProductEntry } from "../../lib/catalog";
 import { subline } from "../../lib/format";
 import { paymentMethods, shop } from "../../config/shop";
@@ -116,7 +116,7 @@ const related = await Promise.all(
           <h2 class="mb-4 text-xl font-bold">相關商品</h2>
           <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
             {related.map((r) => (
-              <ProductCard p={r} />
+              <LiveProductCard client:visible p={r} />
             ))}
           </div>
         </section>
